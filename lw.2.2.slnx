@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="lw.2.2/lw.2.2.vcxproj" Id="7cedae66-d703-4ad7-a22b-2bb48be634c1" />
+</Solution>
